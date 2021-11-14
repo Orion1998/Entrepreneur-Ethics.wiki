@@ -5,4 +5,6 @@ We as a company would love to be considered as the first line of defense between
 Our Cultural Summary: 
 * Unique
 * Uncompromisable
-* 
+* Trustworthy
+* Protective
+* Accessible-to-all
