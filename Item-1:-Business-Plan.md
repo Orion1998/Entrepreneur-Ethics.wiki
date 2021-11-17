@@ -1,4 +1,15 @@
+# **1A: Company Name**
 We here at Snowedin are a startup antivirus software company with the main intentions of combating Spyware for all of our users. With so many security threats including Spyware being present on the internet in today's age, there needs to be a larger brute force defender against these threats. That is where our company would be able to assist. With our software being able to protect against numerous threats (including Spyware) we aim to become the preferred and first line of defense between our users and malicious viruses they may encounter. 
+
+# **1B: Long-Term Vision**
+
+
+# **1C: External Opportunities**
+Some external opportunities that we want to pursue here at SnowedIn are as follows: 
+* Collaboration with DuckDuckGo to emphasize that we have premium antispyware monitoring. Along with not tracking our users data.
+* ForgePoint Capital:  A multi-stage venture capital firm that invests in companies protecting the digital future. ( https://forgepointcap.com/ )
+* Index Ventures: A European venture capital firm with dual headquarters in San Francisco and London, investing in technology-enabled companies with a focus on e-commerce, fintech, mobility, gaming, infrastructure/AI, and security.
+* Fortinet: An American multinational corporation headquartered in Sunnyvale, California. It develops and sells cybersecurity solutions, including but not limited to physical products such as firewalls, plus software and services such as anti-virus protection, intrusion prevention systems and endpoint security components.
 
 
 # **1D: Teams**
