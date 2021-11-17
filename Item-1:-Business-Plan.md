@@ -18,4 +18,36 @@ Sean O. Chen was a Computer Science student at California State University East 
 
 ![](https://user-images.githubusercontent.com/89750708/142144963-87e240a8-a7ab-4a25-89d5-e0cb52f1ef4a.png)
 
-Dylan Hays was a Computer Science student who graduated from California State East Bay. After completing four years of school, he received a Bachelor’s Degree in Computer Science. While attending East Bay, he also pursued and received a minor in Business Administration along with a minor in Information Technology Management. Additionally, Dylan received an Associate’s Degree in Enterprise Security Professional and a Certificate in Cybersecurity from De Anza College prior to attending California State East Bay. Dylan currently serves as the Director of Operations at SnowedIn, he is tasked with ensuring that the company stays profitable and cost-effective, developing plans that promote asset and overall company growth,  and developing effective internal procedures and policies.  
+Dylan Hays was a Computer Science student who graduated from California State East Bay. After completing four years of school, he received a Bachelor’s Degree in Computer Science. While attending East Bay, he also pursued and received a minor in Business Administration along with a minor in Information Technology Management. Additionally, Dylan received an Associate’s Degree in Enterprise Security Professional and a Certificate in Cybersecurity from De Anza College prior to attending California State East Bay. Dylan currently serves as the Director of Operations at SnowedIn, he is tasked with ensuring that the company stays profitable and cost-effective, developing plans that promote asset and overall company growth,  and developing effective internal procedures and policies. 
+
+# **1E: Strategy for next 3-5 years**
+We will differentiate from other companies in the field by focusing more on protecting our user base from government spying rather than malicious attacks, which is a currently untapped market. We will complete these goals by completing our four main objectives.
+
+**Grow our team here at SnowedIn**
+
+Key Results:
+Year 1: 10 employees,
+Year 3: 30 employees,
+Year 5: 100 employees.
+
+**Develop and Release an anti Spyware software**
+
+Key Results:
+3 months: Have a working test version,
+6 months: Begin Beta testing,
+1 year: Release fully working software to the public.
+
+**Grow investment in our company**
+
+Key Results:
+Year 1: $10M in private funding,
+Year 3: $50M in private funding,
+Year 5: Go public with an IPO.
+
+**Grow our Market Share**
+
+Key Results:
+Year 1: Installed on 5% of computers,
+Year 3: Installed on 20%,
+Year 5: Installed on 30%.
+  
