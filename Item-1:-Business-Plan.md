@@ -52,4 +52,4 @@ We will differentiate from other companies in the field by focusing more on prot
   * Year 5: Installed on 30%
  
 # **1F: Slogan**
-Personal Security in the Information Age
+* Personal Security in the Information Age
