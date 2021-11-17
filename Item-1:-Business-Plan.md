@@ -25,31 +25,31 @@ We will differentiate from other companies in the field by focusing more on prot
 
 **Grow our team here at SnowedIn**
 
-Key Results:
-Year 1: 10 employees,
-Year 3: 30 employees,
-Year 5: 100 employees.
+* Key Results:
+  * Year 1: 10 employees
+  * Year 3: 30 employees
+  * Year 5: 100 employees
 
 **Develop and Release an anti Spyware software**
 
-Key Results:
-3 months: Have a working test version,
-6 months: Begin Beta testing,
-1 year: Release fully working software to the public.
+* Key Results:
+  * 3 months: Have a working test version
+  * 6 months: Begin Beta testing
+  * 1 year: Release fully working software to the public
 
 **Grow investment in our company**
 
-Key Results:
-Year 1: $10M in private funding,
-Year 3: $50M in private funding,
-Year 5: Go public with an IPO.
+* Key Results:
+  * Year 1: $10M in private funding
+  * Year 3: $50M in private funding
+  * Year 5: Go public with an IPO
 
 **Grow our Market Share**
 
-Key Results:
-Year 1: Installed on 5% of computers,
-Year 3: Installed on 20%,
-Year 5: Installed on 30%.
+* Key Results:
+  * Year 1: Installed on 5% of computers
+  * Year 3: Installed on 20%
+  * Year 5: Installed on 30%
  
 # **1E: Slogan**
 Personal Security in the Information Age
