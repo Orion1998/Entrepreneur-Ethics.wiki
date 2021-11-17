@@ -1,5 +1,9 @@
+# **3A: Core Values**
 
-Potential Board Members:
+
+
+
+# **3B: Potential Board Members**
 
 **Humberto Gauna:** vCISO, Impact Networking: Humberto Gauna has spent over 30 years in the I.T. field with having experience in numerous other fields as well. Humberto’s background consists of conducting security assessments, program management, client advisory service, solution architecture, security mentorship, budget management, technology innovation, and complex deal analysis and qualification. Humberto’s passion for ensuring the security of personnel and information produces solutions that meet and exceed the basic requirements. Humberto’s experience in security leverages proven security practices from physical and personnel security and brings them into the information security practice. Humberto is someone we are looking for on our board because he offers veteran experience in the field which is helpful to almost all aspects of our startup.
 
