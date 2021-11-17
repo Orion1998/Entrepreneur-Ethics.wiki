@@ -6,5 +6,5 @@ Sean O. Chen was a Computer Science student at California State University East 
 
 
 
-
+![](https://user-images.githubusercontent.com/89750708/142144370-5e57c6dd-bc4e-4f5a-8e1c-7088352e9289.jpg)
 Dylan Hays was a Computer Science student who graduated from California State East Bay. After completing four years of school, he received a Bachelor’s Degree in Computer Science. While attending East Bay, he also pursued and received a minor in Business Administration along with a minor in Information Technology Management. Additionally, Dylan received an Associate’s Degree in Enterprise Security Professional and a Certificate in Cybersecurity from De Anza College prior to attending California State East Bay. Dylan currently serves as the Director of Operations at SnowedIn, he is tasked with ensuring that the company stays profitable and cost-effective, developing plans that promote asset and overall company growth,  and developing effective internal procedures and policies.  
