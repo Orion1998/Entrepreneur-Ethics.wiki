@@ -1,1 +1,1 @@
-![](https://github.com/Orion1998/Entrepreneur-Ethics/issues/1#issue-1055721248)
+![](https://user-images.githubusercontent.com/90725166/142140011-e17a0219-c380-46d3-bd1c-ebd23771d05c.png)
