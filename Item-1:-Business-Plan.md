@@ -2,6 +2,8 @@ We here at Snowedin are a startup antivirus software company with the main inten
 
 
 # **1D: Teams**
+![](https://user-images.githubusercontent.com/90725166/142144225-5d43c57c-954c-4540-bd42-a1b0d85a4854.jpg)
+
 Sean O. Chen was a Computer Science student at California State University East Bay. He received his Bachelor’s of Science Degree for his major in Computer Science. He also received his Associate’s in Science Degree in Computer Science at Diablo Valley College prior to transferring to CSUEB. Sean serves as the CTO (Chief Technology Officer) of SnowedIn, overseeing the product and team management, while providing the application architecture for the start-up tech company. He is known for his reliability, good communication skills, and technical knowledge in the field of Computer Science. His commitment to learning new skills and improving on his existing skills is another reason why he is a valuable individual to SnowedIn. 
 
 
