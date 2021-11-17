@@ -1,8 +1,8 @@
 # **1A: Company Name**
-We here at Snowedin are a startup antivirus software company with the main intentions of combating Spyware for all of our users. With so many security threats including Spyware being present on the internet in today's age, there needs to be a larger brute force defender against these threats. That is where our company would be able to assist. With our software being able to protect against numerous threats (including Spyware) we aim to become the preferred and first line of defense between our users and malicious viruses they may encounter. 
+* SnowedIn
 
 # **1B: Long-Term Vision**
-
+* We here at Snowedin are a startup antivirus software company with the main intentions of combating Spyware for all of our users. With so many security threats including Spyware being present on the internet in today's age, there needs to be a larger brute force defender against these threats. That is where our company would be able to assist. With our software being able to protect against numerous threats (including Spyware) we aim to become the preferred and first line of defense between our users and malicious viruses they may encounter. 
 
 # **1C: External Opportunities**
 Some external opportunities that we want to pursue here at SnowedIn are as follows: 
@@ -11,13 +11,10 @@ Some external opportunities that we want to pursue here at SnowedIn are as follo
 * Index Ventures: A European venture capital firm with dual headquarters in San Francisco and London, investing in technology-enabled companies with a focus on e-commerce, fintech, mobility, gaming, infrastructure/AI, and security.
 * Fortinet: An American multinational corporation headquartered in Sunnyvale, California. It develops and sells cybersecurity solutions, including but not limited to physical products such as firewalls, plus software and services such as anti-virus protection, intrusion prevention systems and endpoint security components.
 
-
 # **1D: Teams**
 ![](https://user-images.githubusercontent.com/90725166/142145311-9bc17d99-c6e2-4cc8-bac5-172a2943a964.jpg)
 
 Sean O. Chen was a Computer Science student at California State University East Bay. He received his Bachelor’s of Science Degree for his major in Computer Science. He also received his Associate’s in Science Degree in Computer Science at Diablo Valley College prior to transferring to CSUEB. Sean serves as the CTO (Chief Technology Officer) of SnowedIn, overseeing the product and team management, while providing the application architecture for the start-up tech company. He is known for his reliability, good communication skills, and technical knowledge in the field of Computer Science. His commitment to learning new skills and improving on his existing skills is another reason why he is a valuable individual to SnowedIn. 
-
-
 
 ![](https://user-images.githubusercontent.com/89750708/142144963-87e240a8-a7ab-4a25-89d5-e0cb52f1ef4a.png)
 
