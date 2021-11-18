@@ -7,7 +7,8 @@
 # **1C: External Opportunities**
 Some external opportunities that we want to pursue here at SnowedIn are as follows: 
 * Collaboration with DuckDuckGo to emphasize that we have premium antispyware monitoring. Along with not tracking our users data.
-* ForgePoint Capital:  A multi-stage venture capital firm that invests in companies protecting the digital future. ( https://forgepointcap.com/ )
+* ForgePoint Capital:  A multi-stage venture capital firm that invests in companies protecting the digital future. 
+( https://forgepointcap.com/ )
 * Index Ventures: A European venture capital firm with dual headquarters in San Francisco and London, investing in technology-enabled companies with a focus on e-commerce, fintech, mobility, gaming, infrastructure/AI, and security.
 * Fortinet: An American multinational corporation headquartered in Sunnyvale, California. It develops and sells cybersecurity solutions, including but not limited to physical products such as firewalls, plus software and services such as anti-virus protection, intrusion prevention systems and endpoint security components.
 
