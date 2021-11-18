@@ -51,6 +51,8 @@ We will differentiate from other companies in the field by focusing more on prot
   * Year 1: Installed on 5% of computers
   * Year 3: Installed on 20%
   * Year 5: Installed on 30%
+
+**Case Study:** McAfee and the rest of our closest competitors all focus on malicious actors rather than government spying. This is an untapped opportunity. They also have significant negative press from their founder, which we will try to avoid.
  
 # **1F: Slogan**
 * Personal Security in the Information Age
