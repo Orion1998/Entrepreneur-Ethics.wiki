@@ -1,5 +1,9 @@
 # **3A: Core Items**
+* **Respecting Privacy of Users:** We here at SnowedIn are extremely passionate about making our users personal privacy our number one priority. This includes making sure that there is an exceptional amount of transparency between us and our users.
 
+* **Acting with Integrity:** Being in a field of combating Spyware and other malicious threats that lurk on the internet, we strive to have a great bond of trust between us and our users. We promise to uphold our company's strong and internal integrity to ensure that you can count on us for protecting your data.
+
+* **Strive for Excellence:** With data breaches and Spyware threats evolving and becoming more elusive everyday, we aim to ensure that our customers know they are protected by having access to the best Spyware defender available. By constantly pushing updates and optimizing our program, we here at SnowedIn promise to always ensure we are delivering a high quality and excellent product to all users. 
 
 
 
