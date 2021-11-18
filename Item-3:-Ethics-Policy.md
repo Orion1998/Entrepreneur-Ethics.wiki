@@ -3,7 +3,9 @@
 
 * **Acting with Integrity:** Being in a field of combating Spyware and other malicious threats that lurk on the internet, we strive to have a great bond of trust between us and our users. We promise to uphold our company's strong and internal integrity to ensure that you can count on us for protecting your data.
 
-* **Strive for Excellence:** With data breaches and Spyware threats evolving and becoming more elusive everyday, we aim to ensure that our customers know they are protected by having access to the best Spyware defender available. By constantly pushing updates and optimizing our program, we here at SnowedIn promise to always ensure we are delivering a high quality and excellent product to all users. 
+* **Striving for Excellence:** With data breaches and Spyware threats evolving and becoming more elusive everyday, we aim to ensure that our customers know they are protected by having access to the best Spyware defender available. By constantly pushing updates and optimizing our program, we here at SnowedIn promise to always ensure we are delivering a high quality and excellent product to all users. 
+
+* **Holding Accountability:** We value our users feedback, whether positive or negative, to the highest degree here at SnowedIn. Our company's product is designed to be subject to user feedback as we take our users inputs into account when deciding what changes/adjustments need to be made. With that in mind having our product be open for feedback aids us in our mission of constantly improving to become the best version we can achieve.
 
 
 
