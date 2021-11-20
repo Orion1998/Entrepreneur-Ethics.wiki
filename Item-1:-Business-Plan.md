@@ -10,7 +10,6 @@ Some external opportunities that we want to pursue here at SnowedIn are as follo
 * ForgePoint Capital:  A multi-stage venture capital firm that invests in companies protecting the digital future. 
 ( https://forgepointcap.com/ )
 * Index Ventures: A European venture capital firm with dual headquarters in San Francisco and London, investing in technology-enabled companies with a focus on e-commerce, fintech, mobility, gaming, infrastructure/AI, and security.
-* Fortinet: An American multinational corporation headquartered in Sunnyvale, California. It develops and sells cybersecurity solutions, including but not limited to physical products such as firewalls, plus software and services such as anti-virus protection, intrusion prevention systems and endpoint security components.
 
 # **1D: Teams**
 ![](https://user-images.githubusercontent.com/90725166/142145311-9bc17d99-c6e2-4cc8-bac5-172a2943a964.jpg)
