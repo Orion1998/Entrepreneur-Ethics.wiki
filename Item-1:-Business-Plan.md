@@ -22,6 +22,7 @@ Some external opportunities that we want to pursue here at SnowedIn are as follo
 
 
 ![](blob:https://imgur.com/9f886657-e535-425d-85e2-fbc1c46d0feb)
+
 **Andrew Zhou** received his Bachelor's degree in Computer Science at California State University East Bay. He acts as the CFO for SnowedIn, working with investors and other external communications as well. His technical skills help in providing the best outside vendors, contractors and customer outlets.
 
 # **1E: Strategy**
