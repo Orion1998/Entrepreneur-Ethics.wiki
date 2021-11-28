@@ -8,7 +8,7 @@
 Some external opportunities that we want to pursue here at SnowedIn are as follows: 
 * Collaboration with DuckDuckGo to emphasize that we have premium antispyware monitoring. Along with not tracking our users data.
 
-* The two capital firms above will help us fund and grow investment for SnowedIn. 
+* The two capital firms below will help us fund and grow investment for SnowedIn. 
   * ForgePoint Capital:  A multi-stage venture capital firm that invests in companies protecting the digital future. 
   * Index Ventures: A European venture capital firm with dual headquarters in San Francisco and London, investing in technology-enabled companies with a focus on e-commerce, fintech, mobility, gaming, infrastructure/AI, and security.
 
