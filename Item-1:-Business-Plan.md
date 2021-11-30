@@ -4,6 +4,15 @@
 # **1B: Long-Term Vision Statement**
 * We here at SnowedIn are a startup anti-spyware software company with the main intentions of combating Spyware for all of our users. With so many security threats including Spyware being present on the internet in today's age, there needs to be a larger brute force defender against these threats. That is where our company would be able to assist. With our software being able to protect against numerous threats (including Spyware) we aim to become the preferred and first line of defense between our users and malicious viruses they may encounter. 
 
+* The idea for our company came from studying the events of Edward Snowden's leaking of NSA documents that enlightened the public about how much government spying is going on in the world.
+
+Questions we want to ask to help us achieve are goals are:
+
+1. Is there a way to stop Spyware threats from even occurring? 
+
+2. What steps can we take in order to be considered as the preferred Anti-Spyware software?
+
+
 # **1C: External Opportunities**
 Some external opportunities that we want to pursue here at SnowedIn are as follows: 
 * Collaboration with DuckDuckGo to emphasize that we have premium antispyware monitoring. Along with not tracking our users data.
